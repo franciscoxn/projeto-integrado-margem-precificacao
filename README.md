@@ -4,9 +4,9 @@
 
 Banco de dados relacional (modelos conceitual, lógico e físico) e dashboard de Business Intelligence em Power BI para acompanhar **margem de lucro, custo, preço e promoções** de um supermercado.
 
-- **Aluno(s):** [nome completo] — RA [00000000]
+- **Aluno(s):**  Francisco Xavier Novais — RA 26002258
 - **Orientadora:** Profa. Mariangela Martimbianco Santos
-- **Empresa beneficiada:** [nome do supermercado] — CNPJ [00.000.000/0000-00]
+- **Empresa beneficiada:** Supermercado perola da Mantiqueira Ltda — CNPJ 07587624/00001-04
 - **ODS:** 8 — Trabalho decente e crescimento econômico
 - **Vídeo (máx. 10 min):** [link]
 
