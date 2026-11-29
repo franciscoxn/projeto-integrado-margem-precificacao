@@ -1,0 +1,11 @@
+id_fornecedor,razao_social,cnpj,cidade,uf,ativo
+1,Distribuidora Serra Verde Ltda,00.000.001/0001-00,Varginha,MG,true
+2,Atacado Mantiqueira Alimentos Ltda,00.000.002/0001-00,Poços de Caldas,MG,true
+3,Bebidas Rio Verde S.A.,00.000.003/0001-00,Três Corações,MG,true
+4,Hortifruti Campo Belo Ltda,00.000.004/0001-00,Campinas,SP,true
+5,Frigorífico Boa Carne Ltda,00.000.005/0001-00,Barretos,SP,true
+6,Laticínios Vale do Sul Ltda,00.000.006/0001-00,Pouso Alegre,MG,true
+7,Higiene & Casa Distribuidora Ltda,00.000.007/0001-00,São Paulo,SP,true
+8,Panificadora Industrial Trigo Dourado Ltda,00.000.008/0001-00,Belo Horizonte,MG,true
+9,Central de Hortaliças Sul de Minas Ltda,00.000.009/0001-00,Lavras,MG,true
+10,Comercial Atacado Brasil Ltda,00.000.010/0001-00,Campinas,SP,true

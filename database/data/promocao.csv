@@ -1,0 +1,10 @@
+id_promocao,nome,percentual_desconto,data_inicio,data_fim
+1,Ofertas de Verão - Bebidas,12,2026-01-10,2026-01-31
+2,Semana do Consumidor - Limpeza,10,2026-03-09,2026-03-15
+3,Páscoa Doce,15,2026-03-30,2026-04-05
+4,Feirão do Café da Manhã,8,2026-05-04,2026-05-17
+5,Churrasco de Junho,12,2026-06-05,2026-06-14
+6,Festa Junina,10,2026-06-15,2026-06-30
+7,Aniversário do Mercado - Higiene,15,2026-08-17,2026-08-23
+8,Semana do Hortifruti,15,2026-09-07,2026-09-13
+9,Mês das Crianças,10,2026-10-05,2026-10-12

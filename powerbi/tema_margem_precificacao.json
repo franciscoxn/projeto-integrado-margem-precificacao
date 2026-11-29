@@ -1,0 +1,13 @@
+{
+  "name": "Margem e Precificação",
+  "dataColors": ["#1F4E79", "#2E75B6", "#9DC3E6", "#ED7D31", "#A5A5A5", "#548235", "#C00000", "#FFC000"],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#1F4E79",
+  "good": "#548235",
+  "neutral": "#FFC000",
+  "bad": "#C00000",
+  "maximum": "#1F4E79",
+  "center": "#FFC000",
+  "minimum": "#C00000"
+}

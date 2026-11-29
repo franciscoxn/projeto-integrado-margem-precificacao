@@ -1,0 +1,362 @@
+id_historico_preco,id_produto,preco_venda,data_inicio,data_fim,motivo
+1,1,24.39,2026-01-01,2026-05-08,Preço inicial
+2,1,25.59,2026-05-09,,Reajuste de custo
+3,2,9.09,2026-01-01,2026-02-13,Preço inicial
+4,2,9.29,2026-02-14,2026-07-15,Reajuste de custo
+5,2,9.39,2026-07-16,2026-10-03,Reajuste de custo
+6,2,9.89,2026-10-04,,Reajuste de custo
+7,3,4.89,2026-01-01,2026-05-11,Preço inicial
+8,3,4.79,2026-05-12,2026-07-30,Reajuste de custo
+9,3,5.09,2026-07-31,2026-10-16,Reajuste de custo
+10,3,4.89,2026-10-17,,Reajuste de custo
+11,4,7.29,2026-01-01,2026-02-11,Preço inicial
+12,4,6.89,2026-02-12,2026-09-13,Reajuste de custo
+13,4,8.49,2026-09-14,,Alinhamento com concorrência
+14,5,4.29,2026-01-01,2026-05-18,Preço inicial
+15,5,4.69,2026-05-19,2026-08-04,Reajuste de custo
+16,5,4.79,2026-08-05,2026-10-23,Reajuste de custo
+17,5,4.59,2026-10-24,,Reajuste de custo
+18,6,16.09,2026-01-01,2026-07-29,Preço inicial
+19,6,20.49,2026-07-30,,Alinhamento com concorrência
+20,7,5.39,2026-01-01,2026-04-20,Preço inicial
+21,7,5.89,2026-04-21,2026-06-29,Reajuste de custo
+22,7,5.59,2026-06-30,2026-09-13,Alinhamento com concorrência
+23,7,5.69,2026-09-14,,Reajuste de custo
+24,8,3.29,2026-01-01,2026-02-12,Preço inicial
+25,8,3.19,2026-02-13,2026-05-01,Reajuste de custo
+26,8,3.39,2026-05-02,2026-07-11,Reajuste de custo
+27,8,3.49,2026-07-12,2026-09-20,Alinhamento com concorrência
+28,8,3.39,2026-09-21,,Reajuste de custo
+29,9,2.49,2026-01-01,2026-05-14,Preço inicial
+30,9,2.59,2026-05-15,2026-10-11,Reajuste de custo
+31,9,2.69,2026-10-12,,Reajuste de custo
+32,10,3.19,2026-01-01,2026-03-08,Preço inicial
+33,10,3.29,2026-03-09,2026-05-27,Reajuste de custo
+34,10,3.09,2026-05-28,2026-08-11,Reajuste de custo
+35,10,3.39,2026-08-12,,Reajuste de custo
+36,11,9.09,2026-01-01,2026-02-19,Preço inicial
+37,11,9.19,2026-02-20,2026-05-08,Reajuste de custo
+38,11,8.79,2026-05-09,2026-07-17,Reajuste de custo
+39,11,9.09,2026-07-18,2026-10-02,Alinhamento com concorrência
+40,11,8.99,2026-10-03,,Reajuste de custo
+41,12,12.59,2026-01-01,2026-02-24,Preço inicial
+42,12,12.89,2026-02-25,2026-05-08,Reajuste de custo
+43,12,12.99,2026-05-09,2026-07-27,Alinhamento com concorrência
+44,12,13.09,2026-07-28,2026-10-11,Reajuste de custo
+45,12,14.09,2026-10-12,,Alinhamento com concorrência
+46,13,2.29,2026-01-01,2026-01-21,Preço inicial
+47,13,2.39,2026-01-22,2026-04-01,Reajuste de custo
+48,13,2.29,2026-04-02,2026-06-14,Reajuste de custo
+49,13,2.39,2026-06-15,,Reajuste de custo
+50,14,3.29,2026-01-01,2026-05-28,Preço inicial
+51,14,3.39,2026-05-29,,Reajuste de custo
+52,15,7.79,2026-01-01,2026-03-01,Preço inicial
+53,15,7.99,2026-03-02,2026-05-19,Reajuste de custo
+54,15,8.79,2026-05-20,2026-08-06,Reajuste de custo
+55,15,8.19,2026-08-07,2026-10-25,Alinhamento com concorrência
+56,15,8.29,2026-10-26,,Reajuste de custo
+57,16,6.29,2026-01-01,2026-03-05,Preço inicial
+58,16,6.99,2026-03-06,2026-05-24,Reajuste de custo
+59,16,6.39,2026-05-25,2026-08-09,Reajuste de custo
+60,16,6.79,2026-08-10,2026-10-19,Reajuste de custo
+61,16,7.19,2026-10-20,,Reajuste de custo
+62,17,8.59,2026-01-01,2026-02-23,Preço inicial
+63,17,8.79,2026-02-24,2026-05-13,Reajuste de custo
+64,17,8.89,2026-05-14,2026-07-29,Reajuste de custo
+65,17,9.29,2026-07-30,2026-10-12,Reajuste de custo
+66,17,9.19,2026-10-13,,Reajuste de custo
+67,18,8.19,2026-01-01,2026-03-13,Preço inicial
+68,18,9.09,2026-03-14,2026-06-01,Alinhamento com concorrência
+69,18,9.39,2026-06-02,2026-08-10,Reajuste de custo
+70,18,9.29,2026-08-11,2026-10-22,Alinhamento com concorrência
+71,18,9.49,2026-10-23,,Reajuste de custo
+72,19,7.49,2026-01-01,2026-01-10,Preço inicial
+73,19,7.39,2026-01-11,2026-01-23,Reajuste de custo
+74,19,7.49,2026-01-24,2026-02-10,Reajuste de custo
+75,19,6.99,2026-02-11,2026-02-27,Reajuste de custo
+76,19,7.39,2026-02-28,2026-03-08,Reajuste de custo
+77,19,7.29,2026-03-09,2026-03-21,Reajuste de custo
+78,19,6.69,2026-03-22,2026-04-07,Reajuste de custo
+79,19,6.49,2026-04-08,2026-04-17,Reajuste de custo
+80,19,6.39,2026-04-18,2026-04-26,Reajuste de custo
+81,19,6.29,2026-04-27,2026-05-12,Reajuste de custo
+82,19,6.19,2026-05-13,2026-05-25,Reajuste de custo
+83,19,6.49,2026-05-26,2026-06-13,Alinhamento com concorrência
+84,19,6.19,2026-06-14,2026-07-10,Reajuste de custo
+85,19,5.59,2026-07-11,2026-07-25,Reajuste de custo
+86,19,5.99,2026-07-26,2026-08-10,Reajuste de custo
+87,19,5.59,2026-08-11,2026-08-19,Reajuste de custo
+88,19,6.09,2026-08-20,2026-09-06,Reajuste de custo
+89,19,6.19,2026-09-07,2026-09-21,Alinhamento com concorrência
+90,19,6.39,2026-09-22,2026-10-14,Alinhamento com concorrência
+91,19,5.99,2026-10-15,2026-10-27,Alinhamento com concorrência
+92,19,6.89,2026-10-28,,Alinhamento com concorrência
+93,20,7.49,2026-01-01,2026-01-12,Preço inicial
+94,20,7.39,2026-01-13,2026-02-08,Reajuste de custo
+95,20,7.29,2026-02-09,2026-02-24,Reajuste de custo
+96,20,6.99,2026-02-25,2026-03-11,Reajuste de custo
+97,20,7.29,2026-03-12,2026-03-20,Reajuste de custo
+98,20,6.99,2026-03-21,2026-04-08,Reajuste de custo
+99,20,7.09,2026-04-09,2026-04-22,Reajuste de custo
+100,20,7.49,2026-04-23,2026-05-08,Reajuste de custo
+101,20,7.29,2026-05-09,2026-05-23,Reajuste de custo
+102,20,8.09,2026-05-24,2026-06-07,Alinhamento com concorrência
+103,20,7.89,2026-06-08,2026-06-25,Reajuste de custo
+104,20,8.49,2026-06-26,2026-07-23,Reajuste de custo
+105,20,9.09,2026-07-24,2026-08-30,Reajuste de custo
+106,20,8.89,2026-08-31,2026-10-04,Reajuste de custo
+107,20,8.99,2026-10-05,2026-10-18,Reajuste de custo
+108,20,8.79,2026-10-19,,Reajuste de custo
+109,21,6.29,2026-01-01,2026-01-14,Preço inicial
+110,21,5.89,2026-01-15,2026-01-29,Alinhamento com concorrência
+111,21,6.49,2026-01-30,2026-02-15,Alinhamento com concorrência
+112,21,6.29,2026-02-16,2026-02-24,Reajuste de custo
+113,21,6.89,2026-02-25,2026-03-15,Alinhamento com concorrência
+114,21,6.49,2026-03-16,2026-03-27,Reajuste de custo
+115,21,6.99,2026-03-28,2026-04-14,Reajuste de custo
+116,21,7.29,2026-04-15,2026-05-01,Reajuste de custo
+117,21,7.19,2026-05-02,2026-05-17,Reajuste de custo
+118,21,6.59,2026-05-18,2026-06-06,Reajuste de custo
+119,21,7.09,2026-06-07,2026-06-19,Alinhamento com concorrência
+120,21,6.49,2026-06-20,2026-06-29,Reajuste de custo
+121,21,6.29,2026-06-30,2026-07-08,Reajuste de custo
+122,21,6.59,2026-07-09,2026-07-18,Reajuste de custo
+123,21,5.99,2026-07-19,2026-08-05,Reajuste de custo
+124,21,6.19,2026-08-06,2026-08-17,Alinhamento com concorrência
+125,21,6.09,2026-08-18,2026-08-29,Reajuste de custo
+126,21,5.99,2026-08-30,2026-09-13,Alinhamento com concorrência
+127,21,5.79,2026-09-14,2026-09-27,Reajuste de custo
+128,21,5.69,2026-09-28,2026-10-11,Reajuste de custo
+129,21,5.29,2026-10-12,2026-10-30,Alinhamento com concorrência
+130,21,5.79,2026-10-31,,Reajuste de custo
+131,22,4.99,2026-01-01,2026-01-10,Preço inicial
+132,22,4.69,2026-01-11,2026-01-25,Alinhamento com concorrência
+133,22,4.79,2026-01-26,2026-02-14,Reajuste de custo
+134,22,4.89,2026-02-15,2026-02-28,Reajuste de custo
+135,22,5.49,2026-03-01,2026-03-16,Reajuste de custo
+136,22,5.29,2026-03-17,2026-04-03,Reajuste de custo
+137,22,5.19,2026-04-04,2026-04-22,Reajuste de custo
+138,22,5.79,2026-04-23,2026-05-07,Alinhamento com concorrência
+139,22,5.99,2026-05-08,2026-05-19,Reajuste de custo
+140,22,5.39,2026-05-20,2026-05-31,Reajuste de custo
+141,22,5.69,2026-06-01,2026-06-14,Reajuste de custo
+142,22,5.29,2026-06-15,2026-07-02,Reajuste de custo
+143,22,5.09,2026-07-03,2026-07-26,Alinhamento com concorrência
+144,22,5.29,2026-07-27,2026-08-14,Reajuste de custo
+145,22,5.09,2026-08-15,2026-08-25,Reajuste de custo
+146,22,4.59,2026-08-26,2026-09-09,Reajuste de custo
+147,22,4.39,2026-09-10,2026-09-27,Reajuste de custo
+148,22,4.29,2026-09-28,2026-10-06,Reajuste de custo
+149,22,4.19,2026-10-07,,Alinhamento com concorrência
+150,23,2.59,2026-01-01,2026-01-13,Preço inicial
+151,23,2.69,2026-01-14,2026-02-01,Alinhamento com concorrência
+152,23,2.49,2026-02-02,2026-03-10,Reajuste de custo
+153,23,2.59,2026-03-11,2026-03-29,Reajuste de custo
+154,23,2.49,2026-03-30,2026-04-07,Reajuste de custo
+155,23,2.69,2026-04-08,2026-05-25,Reajuste de custo
+156,23,2.99,2026-05-26,2026-06-11,Reajuste de custo
+157,23,3.09,2026-06-12,2026-06-27,Alinhamento com concorrência
+158,23,2.99,2026-06-28,2026-07-07,Reajuste de custo
+159,23,3.09,2026-07-08,2026-08-27,Reajuste de custo
+160,23,3.29,2026-08-28,2026-10-19,Reajuste de custo
+161,23,2.99,2026-10-20,2026-10-29,Alinhamento com concorrência
+162,23,3.19,2026-10-30,,Reajuste de custo
+163,24,10.39,2026-01-01,2026-01-12,Preço inicial
+164,24,10.49,2026-01-13,2026-02-09,Alinhamento com concorrência
+165,24,10.19,2026-02-10,2026-02-22,Reajuste de custo
+166,24,10.69,2026-02-23,2026-03-05,Reajuste de custo
+167,24,11.09,2026-03-06,2026-03-20,Reajuste de custo
+168,24,11.29,2026-03-21,2026-03-29,Reajuste de custo
+169,24,11.59,2026-03-30,2026-04-20,Alinhamento com concorrência
+170,24,12.29,2026-04-21,2026-05-04,Reajuste de custo
+171,24,12.39,2026-05-05,2026-05-21,Reajuste de custo
+172,24,12.79,2026-05-22,2026-06-02,Reajuste de custo
+173,24,13.29,2026-06-03,2026-07-02,Reajuste de custo
+174,24,13.09,2026-07-03,2026-07-14,Reajuste de custo
+175,24,13.19,2026-07-15,2026-07-24,Reajuste de custo
+176,24,12.59,2026-07-25,2026-08-05,Reajuste de custo
+177,24,12.09,2026-08-06,2026-08-24,Reajuste de custo
+178,24,11.99,2026-08-25,2026-10-04,Reajuste de custo
+179,24,10.99,2026-10-05,2026-10-17,Reajuste de custo
+180,24,11.19,2026-10-18,2026-10-30,Reajuste de custo
+181,24,10.59,2026-10-31,,Alinhamento com concorrência
+182,25,5.69,2026-01-01,2026-01-12,Preço inicial
+183,25,5.89,2026-01-13,2026-01-29,Reajuste de custo
+184,25,5.69,2026-01-30,2026-02-10,Reajuste de custo
+185,25,5.39,2026-02-11,2026-03-01,Reajuste de custo
+186,25,5.19,2026-03-02,2026-03-26,Reajuste de custo
+187,25,4.89,2026-03-27,2026-04-06,Reajuste de custo
+188,25,4.79,2026-04-07,2026-04-20,Alinhamento com concorrência
+189,25,4.69,2026-04-21,2026-05-06,Reajuste de custo
+190,25,4.59,2026-05-07,2026-05-18,Reajuste de custo
+191,25,4.69,2026-05-19,2026-06-04,Alinhamento com concorrência
+192,25,4.89,2026-06-05,2026-06-23,Alinhamento com concorrência
+193,25,4.99,2026-06-24,2026-07-07,Reajuste de custo
+194,25,5.19,2026-07-08,2026-07-19,Reajuste de custo
+195,25,4.89,2026-07-20,2026-08-07,Reajuste de custo
+196,25,5.19,2026-08-08,2026-08-22,Alinhamento com concorrência
+197,25,5.39,2026-08-23,2026-09-01,Reajuste de custo
+198,25,5.69,2026-09-02,2026-09-16,Reajuste de custo
+199,25,5.59,2026-09-17,2026-10-04,Alinhamento com concorrência
+200,25,5.79,2026-10-05,2026-10-21,Reajuste de custo
+201,25,5.89,2026-10-22,,Reajuste de custo
+202,26,5.09,2026-01-01,2026-01-12,Preço inicial
+203,26,5.29,2026-01-13,2026-01-30,Reajuste de custo
+204,26,4.99,2026-01-31,2026-02-18,Alinhamento com concorrência
+205,26,4.69,2026-02-19,2026-03-09,Reajuste de custo
+206,26,4.59,2026-03-10,2026-03-19,Alinhamento com concorrência
+207,26,4.49,2026-03-20,2026-04-04,Reajuste de custo
+208,26,4.29,2026-04-05,2026-04-16,Reajuste de custo
+209,26,4.39,2026-04-17,2026-04-27,Reajuste de custo
+210,26,4.19,2026-04-28,2026-05-12,Reajuste de custo
+211,26,4.09,2026-05-13,2026-05-21,Reajuste de custo
+212,26,4.29,2026-05-22,2026-05-31,Reajuste de custo
+213,26,4.09,2026-06-01,2026-06-10,Alinhamento com concorrência
+214,26,4.19,2026-06-11,2026-06-20,Alinhamento com concorrência
+215,26,4.29,2026-06-21,2026-07-04,Reajuste de custo
+216,26,4.19,2026-07-05,2026-07-15,Reajuste de custo
+217,26,4.49,2026-07-16,2026-07-25,Reajuste de custo
+218,26,4.39,2026-07-26,2026-08-12,Alinhamento com concorrência
+219,26,4.59,2026-08-13,2026-08-24,Alinhamento com concorrência
+220,26,4.69,2026-08-25,2026-09-05,Reajuste de custo
+221,26,4.79,2026-09-06,2026-09-22,Reajuste de custo
+222,26,4.99,2026-09-23,2026-10-10,Alinhamento com concorrência
+223,26,5.09,2026-10-11,2026-10-19,Alinhamento com concorrência
+224,26,5.39,2026-10-20,,Reajuste de custo
+225,27,16.79,2026-01-01,2026-02-28,Preço inicial
+226,27,17.09,2026-03-01,2026-05-19,Reajuste de custo
+227,27,18.29,2026-05-20,2026-07-31,Reajuste de custo
+228,27,18.99,2026-08-01,2026-10-16,Alinhamento com concorrência
+229,27,19.29,2026-10-17,,Reajuste de custo
+230,28,32.79,2026-01-01,2026-02-07,Preço inicial
+231,28,31.99,2026-02-08,2026-08-31,Reajuste de custo
+232,28,36.79,2026-09-01,,Alinhamento com concorrência
+233,29,22.89,2026-01-01,2026-01-26,Preço inicial
+234,29,23.39,2026-01-27,2026-04-10,Reajuste de custo
+235,29,24.89,2026-04-11,2026-06-22,Reajuste de custo
+236,29,25.49,2026-06-23,2026-09-04,Alinhamento com concorrência
+237,29,25.09,2026-09-05,,Reajuste de custo
+238,30,28.49,2026-01-01,2026-02-10,Preço inicial
+239,30,29.69,2026-02-11,2026-04-30,Reajuste de custo
+240,30,29.89,2026-05-01,2026-07-12,Reajuste de custo
+241,30,33.69,2026-07-13,2026-09-22,Alinhamento com concorrência
+242,30,31.09,2026-09-23,,Alinhamento com concorrência
+243,31,42.09,2026-01-01,2026-02-12,Preço inicial
+244,31,41.39,2026-02-13,2026-04-23,Reajuste de custo
+245,31,41.89,2026-04-24,2026-07-07,Reajuste de custo
+246,31,45.99,2026-07-08,2026-09-16,Reajuste de custo
+247,31,45.19,2026-09-17,,Reajuste de custo
+248,32,31.79,2026-01-01,2026-01-24,Preço inicial
+249,32,32.39,2026-01-25,2026-04-09,Reajuste de custo
+250,32,34.59,2026-04-10,2026-06-19,Alinhamento com concorrência
+251,32,34.79,2026-06-20,2026-09-03,Reajuste de custo
+252,32,35.39,2026-09-04,,Alinhamento com concorrência
+253,33,4.89,2026-01-01,2026-03-27,Preço inicial
+254,33,5.09,2026-03-28,2026-10-21,Reajuste de custo
+255,33,5.49,2026-10-22,,Reajuste de custo
+256,34,42.39,2026-01-01,2026-01-19,Preço inicial
+257,34,45.79,2026-01-20,2026-04-04,Reajuste de custo
+258,34,46.79,2026-04-05,2026-06-23,Reajuste de custo
+259,34,45.29,2026-06-24,2026-09-07,Reajuste de custo
+260,34,47.29,2026-09-08,,Reajuste de custo
+261,35,2.59,2026-01-01,2026-01-23,Preço inicial
+262,35,2.49,2026-01-24,2026-06-16,Reajuste de custo
+263,35,2.59,2026-06-17,2026-08-29,Reajuste de custo
+264,35,2.79,2026-08-30,,Alinhamento com concorrência
+265,36,13.99,2026-01-01,2026-02-09,Preço inicial
+266,36,14.19,2026-02-10,2026-04-30,Reajuste de custo
+267,36,14.49,2026-05-01,2026-07-18,Alinhamento com concorrência
+268,36,15.09,2026-07-19,2026-10-04,Alinhamento com concorrência
+269,36,15.29,2026-10-05,,Reajuste de custo
+270,37,9.09,2026-01-01,2026-03-06,Preço inicial
+271,37,8.69,2026-03-07,2026-05-21,Alinhamento com concorrência
+272,37,9.49,2026-05-22,2026-07-30,Reajuste de custo
+273,37,8.89,2026-07-31,2026-10-10,Reajuste de custo
+274,37,9.79,2026-10-11,,Reajuste de custo
+275,38,3.89,2026-01-01,2026-03-07,Preço inicial
+276,38,3.79,2026-03-08,2026-05-21,Reajuste de custo
+277,38,3.89,2026-05-22,2026-07-31,Reajuste de custo
+278,38,4.09,2026-08-01,2026-10-11,Reajuste de custo
+279,38,3.99,2026-10-12,,Reajuste de custo
+280,39,2.69,2026-01-01,2026-05-11,Preço inicial
+281,39,2.79,2026-05-12,,Alinhamento com concorrência
+282,40,13.29,2026-01-01,2026-02-23,Preço inicial
+283,40,14.19,2026-02-24,2026-05-07,Reajuste de custo
+284,40,13.39,2026-05-08,2026-07-19,Reajuste de custo
+285,40,14.59,2026-07-20,2026-10-04,Reajuste de custo
+286,40,14.99,2026-10-05,,Alinhamento com concorrência
+287,41,4.99,2026-01-01,2026-01-28,Preço inicial
+288,41,4.69,2026-01-29,2026-04-13,Reajuste de custo
+289,41,4.79,2026-04-14,2026-06-28,Reajuste de custo
+290,41,5.19,2026-06-29,2026-09-10,Alinhamento com concorrência
+291,41,5.29,2026-09-11,,Reajuste de custo
+292,42,13.19,2026-01-01,2026-01-29,Preço inicial
+293,42,12.49,2026-01-30,2026-04-15,Reajuste de custo
+294,42,12.69,2026-04-16,2026-07-03,Reajuste de custo
+295,42,13.59,2026-07-04,2026-09-18,Reajuste de custo
+296,42,13.09,2026-09-19,,Alinhamento com concorrência
+297,43,6.69,2026-01-01,2026-01-25,Preço inicial
+298,43,6.39,2026-01-26,2026-06-25,Reajuste de custo
+299,43,6.89,2026-06-26,2026-09-13,Reajuste de custo
+300,43,6.69,2026-09-14,,Reajuste de custo
+301,44,1.79,2026-01-01,2026-02-16,Preço inicial
+302,44,1.69,2026-02-17,2026-05-03,Alinhamento com concorrência
+303,44,1.79,2026-05-04,2026-07-14,Alinhamento com concorrência
+304,44,1.89,2026-07-15,2026-09-29,Alinhamento com concorrência
+305,44,1.79,2026-09-30,,Reajuste de custo
+306,45,1.79,2026-01-01,2026-10-10,Preço inicial
+307,45,1.89,2026-10-11,,Reajuste de custo
+308,46,15.69,2026-01-01,2026-02-11,Preço inicial
+309,46,14.59,2026-02-12,2026-04-26,Reajuste de custo
+310,46,14.89,2026-04-27,2026-07-10,Reajuste de custo
+311,46,15.99,2026-07-11,2026-09-24,Reajuste de custo
+312,46,15.29,2026-09-25,,Alinhamento com concorrência
+313,47,5.49,2026-01-01,2026-01-21,Preço inicial
+314,47,5.79,2026-01-22,2026-04-02,Reajuste de custo
+315,47,5.89,2026-04-03,2026-06-19,Reajuste de custo
+316,47,5.99,2026-06-20,2026-08-31,Reajuste de custo
+317,47,5.69,2026-09-01,,Reajuste de custo
+318,48,22.39,2026-01-01,2026-01-16,Preço inicial
+319,48,22.59,2026-01-17,2026-04-01,Reajuste de custo
+320,48,21.29,2026-04-02,2026-06-17,Reajuste de custo
+321,48,22.79,2026-06-18,2026-08-27,Alinhamento com concorrência
+322,48,22.19,2026-08-28,,Reajuste de custo
+323,49,13.39,2026-01-01,2026-03-08,Preço inicial
+324,49,13.29,2026-03-09,2026-05-20,Alinhamento com concorrência
+325,49,13.19,2026-05-21,2026-07-30,Alinhamento com concorrência
+326,49,14.69,2026-07-31,2026-10-16,Reajuste de custo
+327,49,14.79,2026-10-17,,Alinhamento com concorrência
+328,50,7.59,2026-01-01,2026-02-24,Preço inicial
+329,50,7.19,2026-02-25,2026-05-13,Reajuste de custo
+330,50,7.79,2026-05-14,2026-10-15,Reajuste de custo
+331,50,7.99,2026-10-16,,Alinhamento com concorrência
+332,51,15.49,2026-01-01,2026-02-05,Preço inicial
+333,51,15.69,2026-02-06,2026-04-01,Reajuste de custo
+334,51,16.99,2026-04-02,2026-05-31,Alinhamento com concorrência
+335,51,15.89,2026-06-01,2026-08-03,Reajuste de custo
+336,51,16.19,2026-08-04,2026-10-03,Alinhamento com concorrência
+337,51,16.39,2026-10-04,,Reajuste de custo
+338,52,11.59,2026-01-01,2026-02-22,Preço inicial
+339,52,11.69,2026-02-23,2026-04-25,Reajuste de custo
+340,52,12.49,2026-04-26,2026-06-26,Reajuste de custo
+341,52,12.79,2026-06-27,2026-08-20,Reajuste de custo
+342,52,12.09,2026-08-21,2026-10-20,Reajuste de custo
+343,52,12.89,2026-10-21,,Reajuste de custo
+344,53,9.89,2026-01-01,2026-01-25,Preço inicial
+345,53,10.29,2026-01-26,2026-03-23,Reajuste de custo
+346,53,10.39,2026-03-24,2026-05-25,Reajuste de custo
+347,53,10.09,2026-05-26,2026-07-26,Reajuste de custo
+348,53,10.79,2026-07-27,2026-09-25,Alinhamento com concorrência
+349,53,11.09,2026-09-26,,Reajuste de custo
+350,54,5.59,2026-01-01,2026-02-19,Preço inicial
+351,54,5.79,2026-02-20,2026-04-21,Reajuste de custo
+352,54,5.89,2026-04-22,2026-06-25,Reajuste de custo
+353,54,5.79,2026-06-26,2026-08-24,Alinhamento com concorrência
+354,54,5.99,2026-08-25,2026-10-27,Reajuste de custo
+355,54,6.09,2026-10-28,,Reajuste de custo
+356,55,9.09,2026-01-01,2026-02-17,Preço inicial
+357,55,9.49,2026-02-18,2026-04-17,Reajuste de custo
+358,55,9.69,2026-04-18,2026-06-14,Alinhamento com concorrência
+359,55,9.49,2026-06-15,2026-08-16,Reajuste de custo
+360,55,9.59,2026-08-17,2026-10-13,Reajuste de custo
+361,55,10.19,2026-10-14,,Reajuste de custo

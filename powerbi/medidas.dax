@@ -1,0 +1,170 @@
+// =====================================================================
+// TABELA CALENDARIO + MEDIDAS DAX
+// Modelagem > Nova tabela (Calendario) e depois Nova medida (cada bloco).
+// Nomes das tabelas = nomes dos CSV (categoria, produto, item_venda ...).
+// =====================================================================
+
+// ---------------------------------------------------------------------
+// 0) TABELA CALENDARIO  (marcar como "Tabela de datas" pela coluna Date)
+// ---------------------------------------------------------------------
+Calendario =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2025, 12, 1 ), DATE ( 2026, 12, 31 ) ),
+    "Ano", YEAR ( [Date] ),
+    "MesNum", MONTH ( [Date] ),
+    "Mes", SWITCH ( MONTH ( [Date] ), 1, "jan", 2, "fev", 3, "mar", 4, "abr", 5, "mai", 6, "jun",
+                    7, "jul", 8, "ago", 9, "set", 10, "out", 11, "nov", "dez" ),
+    "AnoMes", FORMAT ( [Date], "yyyy-mm" ),
+    "DiaSemanaNum", WEEKDAY ( [Date], 2 ),
+    "DiaSemana", SWITCH ( WEEKDAY ( [Date], 2 ), 1, "seg", 2, "ter", 3, "qua", 4, "qui", 5, "sex", 6, "sáb", "dom" )
+)
+// Depois: classificar "Mes" por "MesNum" e "DiaSemana" por "DiaSemanaNum"
+//         (Ferramentas de coluna > Classificar por coluna).
+
+// ---------------------------------------------------------------------
+// 1) VENDAS E RESULTADO                                  (pasta: Vendas)
+// ---------------------------------------------------------------------
+Qtd Vendida = SUM ( item_venda[quantidade] )                                  // formato: 0,0
+
+Nº de Vendas = DISTINCTCOUNT ( item_venda[id_venda] )                         // formato: #.##0
+
+Produtos Vendidos = DISTINCTCOUNT ( item_venda[id_produto] )
+
+Receita Bruta =
+SUMX ( item_venda, item_venda[quantidade] * item_venda[preco_unitario_tabela] )   // R$
+
+Desconto Concedido =
+SUMX ( item_venda, item_venda[quantidade] * item_venda[desconto_unitario] )       // R$
+
+Receita Líquida = [Receita Bruta] - [Desconto Concedido]                       // R$
+
+CMV =
+SUMX ( item_venda, item_venda[quantidade] * item_venda[custo_unitario] )          // R$ (Custo da Mercadoria Vendida)
+
+Lucro Bruto = [Receita Líquida] - [CMV]                                         // R$
+
+Margem Bruta % = DIVIDE ( [Lucro Bruto], [Receita Líquida] )                    // formato: 0,0%
+
+Markup % = DIVIDE ( [Lucro Bruto], [CMV] )                                      // formato: 0,0%
+
+Ticket Médio = DIVIDE ( [Receita Líquida], [Nº de Vendas] )                     // R$
+
+Desconto % da Receita Bruta = DIVIDE ( [Desconto Concedido], [Receita Bruta] )  // 0,0%
+
+// ---------------------------------------------------------------------
+// 2) META DE MARGEM E STATUS                                  (pasta: Meta)
+// ---------------------------------------------------------------------
+// Meta ponderada pela receita liquida de cada categoria
+Meta de Margem % =
+DIVIDE (
+    SUMX (
+        item_venda,
+        RELATED ( categoria[margem_meta_pct] ) / 100
+            * item_venda[quantidade] * ( item_venda[preco_unitario_tabela] - item_venda[desconto_unitario] )
+    ),
+    [Receita Líquida]
+)
+
+Gap vs Meta (p.p.) = ( [Margem Bruta %] - [Meta de Margem %] ) * 100            // formato: 0,0
+
+Status da Margem =
+VAR m    = [Margem Bruta %]
+VAR meta = [Meta de Margem %]
+RETURN
+    IF ( ISBLANK ( m ), BLANK (),
+        IF ( m < 0, "Negativa", IF ( m < meta, "Abaixo da meta", "Na meta" ) ) )
+
+Cor do Status =                                   // usar em Formatação condicional > Valor do campo
+SWITCH ( [Status da Margem], "Negativa", "#C00000", "Abaixo da meta", "#ED7D31", "Na meta", "#548235", BLANK () )
+
+Produtos Abaixo da Meta =
+COUNTROWS (
+    FILTER (
+        ADDCOLUMNS ( VALUES ( produto[id_produto] ), "@m", [Margem Bruta %], "@meta", [Meta de Margem %] ),
+        NOT ISBLANK ( [@m] ) && [@m] < [@meta]
+    )
+)
+
+Produtos com Margem Negativa =
+COUNTROWS (
+    FILTER ( ADDCOLUMNS ( VALUES ( produto[id_produto] ), "@m", [Margem Bruta %] ), NOT ISBLANK ( [@m] ) && [@m] < 0 )
+)
+
+% Produtos Abaixo da Meta = DIVIDE ( [Produtos Abaixo da Meta], [Produtos Vendidos] )
+
+// ---------------------------------------------------------------------
+// 3) PRECIFICACAO                                         (pasta: Preço)
+// ---------------------------------------------------------------------
+Preço Médio Praticado = DIVIDE ( [Receita Líquida], [Qtd Vendida] )             // R$
+
+Custo Médio de Reposição = DIVIDE ( [CMV], [Qtd Vendida] )                      // R$ (custo da ultima compra na data da venda)
+
+Preço Sugerido pela Meta = DIVIDE ( [Custo Médio de Reposição], 1 - [Meta de Margem %] )   // R$
+
+Ajuste de Preço Necessário = [Preço Sugerido pela Meta] - [Preço Médio Praticado]          // R$
+
+Ajuste de Preço % = DIVIDE ( [Ajuste de Preço Necessário], [Preço Médio Praticado] )       // 0,0%
+
+// Requer relacionamento INATIVO Calendario[Date] -> historico_preco[data_inicio]
+Reajustes de Preço =
+CALCULATE (
+    COUNTROWS ( historico_preco ),
+    historico_preco[motivo] <> "Preço inicial",
+    USERELATIONSHIP ( Calendario[Date], historico_preco[data_inicio] )
+)
+
+Preço Vigente =                                    // usar com UM produto selecionado
+CALCULATE ( MAX ( historico_preco[preco_venda] ), historico_preco[data_fim] = BLANK () )
+
+// ---------------------------------------------------------------------
+// 4) CUSTOS E FORNECEDORES                           (pasta: Compras)
+// ---------------------------------------------------------------------
+Qtd Comprada = SUM ( item_compra[quantidade] )
+
+Valor Comprado =
+SUMX ( item_compra, item_compra[quantidade] * item_compra[custo_unitario] )     // R$
+
+Custo Médio de Compra = DIVIDE ( [Valor Comprado], [Qtd Comprada] )             // R$
+
+Custo Médio Mês Anterior =
+CALCULATE ( [Custo Médio de Compra], DATEADD ( Calendario[Date], -1, MONTH ) )
+
+Variação de Custo vs Mês Anterior % =
+DIVIDE ( [Custo Médio de Compra] - [Custo Médio Mês Anterior], [Custo Médio Mês Anterior] )
+
+Variação de Custo vs Jan/26 % =
+VAR base =
+    CALCULATE ( [Custo Médio de Compra], FILTER ( ALL ( Calendario ), Calendario[AnoMes] = "2026-01" ) )
+RETURN
+    DIVIDE ( [Custo Médio de Compra] - base, base )
+
+Economia Potencial (fornecedor mais barato) =
+SUMX (
+    VALUES ( produto[id_produto] ),
+    VAR menor = MINX ( ALL ( fornecedor[razao_social] ), [Custo Médio de Compra] )
+    RETURN ( [Custo Médio de Compra] - menor ) * [Qtd Comprada]
+)
+
+// ---------------------------------------------------------------------
+// 5) PROMOCOES                                            (pasta: Promoções)
+// ---------------------------------------------------------------------
+Receita em Promoção =
+CALCULATE ( [Receita Líquida], item_venda[id_promocao] <> BLANK () )
+
+Lucro em Promoção =
+CALCULATE ( [Lucro Bruto], item_venda[id_promocao] <> BLANK () )
+
+Margem em Promoção % = DIVIDE ( [Lucro em Promoção], [Receita em Promoção] )
+
+Receita sem Promoção =
+CALCULATE ( [Receita Líquida], item_venda[id_promocao] = BLANK () )
+
+Lucro sem Promoção =
+CALCULATE ( [Lucro Bruto], item_venda[id_promocao] = BLANK () )
+
+Margem sem Promoção % = DIVIDE ( [Lucro sem Promoção], [Receita sem Promoção] )
+
+Impacto da Promoção na Margem (p.p.) =
+( [Margem em Promoção %] - [Margem sem Promoção %] ) * 100
+
+% da Receita em Promoção = DIVIDE ( [Receita em Promoção], [Receita Líquida] )

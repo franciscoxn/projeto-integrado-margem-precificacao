@@ -1,0 +1,56 @@
+id_produto,id_categoria,sku,nome,unidade_medida,ativo,data_cadastro
+1,1,SKU0001,Arroz Tipo 1 5kg,un,true,2025-12-01
+2,1,SKU0002,Feijão Carioca 1kg,un,true,2025-12-01
+3,1,SKU0003,Açúcar Refinado 1kg,un,true,2025-12-01
+4,1,SKU0004,Óleo de Soja 900ml,un,true,2025-12-01
+5,1,SKU0005,Macarrão Espaguete 500g,un,true,2025-12-01
+6,1,SKU0006,Café Torrado 500g,un,true,2025-12-01
+7,1,SKU0007,Farinha de Trigo 1kg,un,true,2025-12-01
+8,1,SKU0008,Molho de Tomate 340g,un,true,2025-12-01
+9,1,SKU0009,Sal Refinado 1kg,un,true,2025-12-01
+10,1,SKU0010,Biscoito Recheado 130g,un,true,2025-12-01
+11,2,SKU0011,Refrigerante Cola 2L,un,true,2025-12-01
+12,2,SKU0012,Suco de Uva Integral 1L,un,true,2025-12-01
+13,2,SKU0013,"Água Mineral 1,5L",un,true,2025-12-01
+14,2,SKU0014,Cerveja Lata 350ml,un,true,2025-12-01
+15,2,SKU0015,Energético 250ml,un,true,2025-12-01
+16,2,SKU0016,"Chá Gelado 1,5L",un,true,2025-12-01
+17,2,SKU0017,Água de Coco 1L,un,true,2025-12-01
+18,2,SKU0018,Refrigerante Guaraná 2L,un,true,2025-12-01
+19,3,SKU0019,Banana Prata,kg,true,2025-12-01
+20,3,SKU0020,Tomate,kg,true,2025-12-01
+21,3,SKU0021,Batata,kg,true,2025-12-01
+22,3,SKU0022,Cebola,kg,true,2025-12-01
+23,3,SKU0023,Alface,un,true,2025-12-01
+24,3,SKU0024,Maçã,kg,true,2025-12-01
+25,3,SKU0025,Laranja,kg,true,2025-12-01
+26,3,SKU0026,Cenoura,kg,true,2025-12-01
+27,4,SKU0027,Peito de Frango,kg,true,2025-12-01
+28,4,SKU0028,Carne Moída,kg,true,2025-12-01
+29,4,SKU0029,Linguiça Toscana,kg,true,2025-12-01
+30,4,SKU0030,Presunto Fatiado,kg,true,2025-12-01
+31,4,SKU0031,Bacon,kg,true,2025-12-01
+32,4,SKU0032,Costela Bovina,kg,true,2025-12-01
+33,5,SKU0033,Leite Integral 1L,un,true,2025-12-01
+34,5,SKU0034,Queijo Mussarela,kg,true,2025-12-01
+35,5,SKU0035,Iogurte Natural 170g,un,true,2025-12-01
+36,5,SKU0036,Manteiga 200g,un,true,2025-12-01
+37,5,SKU0037,Requeijão 200g,un,true,2025-12-01
+38,5,SKU0038,Creme de Leite 200g,un,true,2025-12-01
+39,6,SKU0039,Detergente 500ml,un,true,2025-12-01
+40,6,SKU0040,Sabão em Pó 1kg,un,true,2025-12-01
+41,6,SKU0041,Água Sanitária 1L,un,true,2025-12-01
+42,6,SKU0042,Amaciante 2L,un,true,2025-12-01
+43,6,SKU0043,Desinfetante 1L,un,true,2025-12-01
+44,6,SKU0044,Esponja Multiuso,un,true,2025-12-01
+45,7,SKU0045,Sabonete 85g,un,true,2025-12-01
+46,7,SKU0046,Shampoo 350ml,un,true,2025-12-01
+47,7,SKU0047,Creme Dental 90g,un,true,2025-12-01
+48,7,SKU0048,Papel Higiênico 12 rolos,un,true,2025-12-01
+49,7,SKU0049,Desodorante Aerosol,un,true,2025-12-01
+50,7,SKU0050,Absorvente,un,true,2025-12-01
+51,8,SKU0051,Pão Francês,kg,true,2025-12-01
+52,8,SKU0052,Bolo de Fubá,un,true,2025-12-01
+53,8,SKU0053,Pão de Forma 500g,un,true,2025-12-01
+54,8,SKU0054,Broa de Milho,un,true,2025-12-01
+55,8,SKU0055,Rosca Doce,un,true,2025-12-01
