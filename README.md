@@ -58,13 +58,4 @@ Os CSV deste repositório são **dados simulados** (`tools/gerar_dados.py`), cri
 
 ![DER lógico](docs/img/der_logico.png)
 
-## Checklist de entrega (AVA)
 
-- [x] Repositório público no GitHub (este)
-- [x] Relatório Técnico (`docs/`)
-- [x] Modelos Conceitual, Lógico e Físico (`docs/img/`, `database/`)
-- [x] Arquivo `.pbix` (`powerbi/`)
-- [x] Link do vídeo (até 10 min)
-- [x] Documento de consentimento da empresa assinado
-- [x] Comprovante de Inscrição e Situação Cadastral (CNPJ ATIVO)
-- [x] Relatório de Extensão preenchido na Intranet
