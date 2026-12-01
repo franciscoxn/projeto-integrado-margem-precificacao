@@ -1,17 +1,16 @@
 ---
 title: "Margem de Lucro e Precificação em Supermercado: modelagem de dados e dashboard de Business Intelligence"
 subtitle: "Relatório Técnico — Projeto Integrado, Análise e Desenvolvimento de Sistemas (EaD) — Módulo Modelagem de Dados — 4º trimestre de 2026"
-author: "[Nome completo do(s) aluno(s)] — RA [00000000]"
-date: "São João da Boa Vista, SP — Novembro de 2026"
+author: "Francisco Xavier Novais— RA 26002258"
+date: "VARGEM GRANDE DO SUL, SP  — Novembro de 2026"
 lang: pt-BR
 ---
 
 **Instituição:** UNIFEOB — Centro Universitário da Fundação de Ensino Octávio Bastos, Escola de Negócios e Tecnologia EaD\
 **Orientadora:** Profa. Mariangela Martimbianco Santos\
-**Empresa beneficiada:** [Nome do supermercado] — CNPJ [00.000.000/0000-00] — [Cidade/UF]\
-**Repositório:** [link do GitHub]
+**Empresa beneficiada:** Supermercado perola da Mantiqueira Ltda — CNPJ 07587624/00001-04  — VARGEM GRANDE DO SUL, SP \
+**Repositório:** https://github.com/franciscoxn/projeto-integrado-margem-precificacao.
 
-> **Antes de entregar:** substitua todos os trechos entre colchetes `[ ]` e leia a seção 9 (Origem dos dados), que precisa refletir a realidade do seu trabalho.
 
 # 1. Introdução
 
@@ -21,9 +20,9 @@ Este projeto propõe e implementa uma solução de **Business Intelligence** par
 
 # 2. Empresa beneficiada e contexto
 
-O beneficiário é o supermercado **[Nome do supermercado]**, empresa ativa no CNPJ, localizada em [cidade/UF], com [descrever porte: nº de funcionários, nº de caixas, nº aproximado de itens]. O consentimento formal da empresa (documento assinado) e o Comprovante de Inscrição e de Situação Cadastral acompanham a entrega no AVA, conforme exigido pelo manual do Projeto Integrado.
+O beneficiário é o Supermercado perola da Mantiqueira Ltda, empresa ativa no CNPJ 07587624/00001-04, localizada em VARGEM GRANDE DO SUL, SP , com microempresa(ME)  12 funcionários, 4 caixas, aproximado de itens 1200. O consentimento formal da empresa (documento assinado) e o Comprovante de Inscrição e de Situação Cadastral acompanham a entrega no AVA, conforme exigido pelo manual do Projeto Integrado.
 
-**Situação atual (preencher conforme levantamento com o gestor):** [como os preços são definidos hoje, quais planilhas/sistemas existem, quem decide reajustes, com que frequência o custo é revisado].
+**Situação atual (preencher conforme levantamento com o gestor):** os preços são definidos hoje, em planilhas/sistemas existente, quem decide reajustes, o custo é revisado de forma esporadica.
 
 # 3. Problema, justificativa e objetivos
 
@@ -43,7 +42,7 @@ O beneficiário é o supermercado **[Nome do supermercado]**, empresa ativa no C
 
 # 4. Objetivos de Desenvolvimento Sustentável (ODS)
 
-O projeto se vincula ao **ODS 8 — Trabalho decente e crescimento econômico**, em especial às metas de elevar a produtividade por meio da modernização tecnológica e da inovação (meta 8.2) e de apoiar o crescimento de micro, pequenas e médias empresas (meta 8.3). Ao dar ao pequeno e médio varejista uma ferramenta de gestão baseada em dados, o trabalho contribui para a sustentabilidade financeira do negócio local e para a manutenção de empregos. *(Confirme o texto oficial das metas em [brasil.un.org/pt-br/sdgs/8](https://brasil.un.org/pt-br/sdgs/8) e use a mesma redação no Relatório de Extensão.)*
+O projeto se vincula ao **ODS 8 — Trabalho decente e crescimento econômico**, em especial às metas de elevar a produtividade por meio da modernização tecnológica e da inovação (meta 8.2) e de apoiar o crescimento de micro, pequenas e médias empresas (meta 8.3). Ao dar ao pequeno e médio varejista uma ferramenta de gestão baseada em dados, o trabalho contribui para a sustentabilidade financeira do negócio local e para a manutenção de empregos.
 
 # 5. Requisitos e regras de negócio
 
@@ -102,7 +101,6 @@ O modelo conceitual representa o negócio sem se prender a decisões de implemen
 - **adquire** (Compra × Produto): quantidade e custo unitário;
 - **registra** (Venda × Produto, com Promoção opcional): quantidade, preço de tabela, desconto e custo unitário — um relacionamento ternário em que a promoção é opcional (0..1).
 
-![Modelo conceitual (notação de Chen simplificada)](img/modelo_conceitual.png)
 
 | Relacionamento | Cardinalidade | Observação |
 |---|---|---|
@@ -118,7 +116,7 @@ O modelo conceitual representa o negócio sem se prender a decisões de implemen
 
 O modelo lógico transforma o conceitual em tabelas relacionais. Os relacionamentos N:N tornaram-se **tabelas associativas**: `item_compra`, `item_venda` (com atributos próprios) e `promocao_produto` (apenas as duas chaves, com chave primária composta). O diagrama abaixo mostra tabelas, chaves primárias (PK), chaves estrangeiras (FK) e a notação pé-de-galinha (a bolinha indica participação opcional).
 
-![DER lógico](img/der_logico.png)
+
 
 **Normalização.** O modelo está em **3ª forma normal**: todos os atributos são atômicos (1FN); em tabelas com chave composta natural (`promocao_produto`) não há dependência parcial (2FN); e não há dependências transitivas — por exemplo, o nome da categoria e sua meta ficam em `categoria`, não em `produto` (3FN). O total da venda **não é armazenado**; é calculado a partir dos itens, evitando redundância.
 
